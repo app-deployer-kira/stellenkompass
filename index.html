@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Stellenkompass Kindheitspädagogik</title>
+<meta name="claude:search" content="Stellenbörse und Bewerbungstracker für Kindheitspädagogik im Umkreis von 100 km um Dortmund. Man filtert Stellen nach Bereich, Entfernung, Gehalt, Frist und Schichtdienst, merkt sie vor und hält Notizen und Bewerbungsstatus fest. Gelber Kopf mit Umkreiskarte und den nächsten Fristen, darunter die Stellenliste. Auch: Jobsuche, Job-Dashboard, Jobbörse.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b1420);--ink:light-dark(#2a1633,#f6eef8);--mut:light-dark(#66566d,#bfb0c6);--sun:light-dark(#ffd23f,#3a2a45);--sunink:light-dark(#2a1633,#fff3c9);--line:light-dark(#e6dfe9,#40324a);--soft:light-dark(#f7f3f8,#271d2e);--red:light-dark(#c8264b,#ff8aa3);--redbg:light-dark(#c8264b,#d63a5e);--plum:light-dark(#5a2a6e,#ffd23f);--onplum:light-dark(#ffffff,#2a1633)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.1;margin:0}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{min-height:44px;cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+a{color:inherit}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--sun);color:var(--sunink)}
+.top .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 40px;align-items:center;padding-block:28px}
+.top h1{font-size:clamp(32px,4.6vw,50px)}
+.stand{margin:10px 0 20px;font-weight:500}
+.fr h2{font-size:20px;margin-bottom:4px}
+.fr button{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;width:100%;text-align:left;background:none;border:0;border-top:1.5px solid color-mix(in srgb,var(--sunink) 28%,transparent);padding:8px 0;align-items:baseline}
+.fr button:hover span{text-decoration:underline}
+.fr b{font-weight:700;white-space:nowrap}
+#map{width:100%;max-width:520px;display:block;margin:auto;touch-action:manipulation}
+#map text{font:600 7.5px Figtree,sans-serif;fill:var(--sunink);paint-order:stroke;stroke:light-dark(#ffe486,#4a3757);stroke-width:2.2px;stroke-linejoin:round}
+#map .r{fill:none;stroke:var(--sunink);stroke-opacity:.3;stroke-width:.6}
+#map .in{fill:light-dark(#ffe486,#4a3757)}
+#map .c{fill:var(--redbg);stroke:var(--sun);stroke-width:.8;cursor:pointer}
+#map .c.off{fill-opacity:.22}#map .c.sel{stroke:var(--sunink);stroke-width:1.8}
+.cap{text-align:center;font-size:14px;margin:4px 0 0}
+@media(max-width:680px){.top .w{grid-template-columns:minmax(0,1fr)}#map{max-width:360px}}
+</style>
+<header class="top"><div class="w">
+<div><h1>Stellenkompass Kindheitspädagogik</h1><p class="stand" id="stand" role="status">Stellen werden geladen …</p>
+<div class="fr" id="frwrap" hidden><h2>Nächste Fristen</h2><div id="fr"></div></div></div>
+<div><svg id="map" viewBox="-112 -108 224 216" role="group" aria-label="Umkreiskarte um Dortmund, Orte mit Stellen"></svg><p class="cap">Einen Punkt antippen, um nur diesen Ort zu zeigen</p></div>
+</div></header>
+<style>
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--ink);margin-top:20px;overflow-x:auto}
+.tabs button{flex:none;border:0;background:none;padding:8px 14px;font-weight:600;border-radius:10px 10px 0 0}
+.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.cats button{border:1.5px solid var(--line);background:var(--bg);border-radius:22px;padding:6px 14px;font-weight:500}
+.cats button[aria-pressed=true]{background:var(--plum);color:var(--onplum);border-color:var(--plum)}
+.cats small{font-size:14px;opacity:.75}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 18px;align-items:end}
+.row label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.row input[type=search],.row select{width:100%;height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);padding:0 12px;font-size:16px;font-weight:400}
+.row input[type=range]{height:46px;width:100%;accent-color:var(--plum);margin:0}
+.chk{display:flex;flex-wrap:wrap;gap:0 22px;margin:10px 0 0}
+.chk label{display:flex;align-items:center;gap:8px;min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--plum)}
+.res{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 16px;margin-top:12px}
+.res strong{font:700 24px Gabarito,sans-serif}
+.lnk{border:0;background:none;text-decoration:underline;padding:0 4px;font-weight:600}
+</style>
+<main class="w">
+<div class="tabs" id="tabs"></div>
+<section id="filters" aria-label="Filter">
+<div class="cats" id="cats"></div>
+<div class="row">
+<label>Suche<input type="search" id="q" placeholder="Titel, Träger oder Ort"></label>
+<label><span>Umkreis: <output id="kmo">100</output> km</span><input type="range" id="km" min="10" max="100" step="5" value="100"></label>
+<label>Sortieren<select id="sort"><option value="fit">Passung</option><option value="frist">Frist zuerst</option><option value="neu">Neueste zuerst</option><option value="nah">Entfernung</option><option value="geld">Einstiegsgehalt</option></select></label>
+<label>Jetziges Gehalt (SD 12)<select id="stufe"><option value="0">Stufe 1: 4.103 €</option><option value="1">Stufe 2: 4.408 €</option><option value="2">Stufe 3: 4.891 €</option><option value="3">Stufe 4: 5.420 €</option></select></label>
+</div>
+<div class="chk">
+<label><input type="checkbox" id="onlyA">Kindheitspädagogik genannt</label>
+<label><input type="checkbox" id="noshift">Kein Schichtdienst genannt</label>
+<label><input type="checkbox" id="nolead" checked>Ohne Leitungsstellen</label>
+<label><input type="checkbox" id="unb">Unbefristet</label>
+<label><input type="checkbox" id="money">Einstieg wie jetzt oder besser</label>
+</div></section>
+<div class="res"><span><strong id="n"></strong> <span id="ntxt"></span></span><button class="lnk" id="reset">Filter zurücksetzen</button></div>
+<style>
+.job{display:grid;grid-template-columns:minmax(0,1fr) 210px 170px;gap:6px 24px;border-top:1.5px solid var(--line);padding:20px 0}
+.job:first-child{border-top:0}
+.job h3{font-size:21px}.job h3 a{text-decoration:none}.job h3 a:hover{text-decoration:underline}
+.job p{margin:4px 0 0}
+.mut{color:var(--mut);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:14px}
+.tags span{background:var(--soft);border-radius:6px;padding:2px 8px}
+.tags .a{background:var(--sun);color:var(--sunink);font-weight:600}
+.tags .new{background:var(--redbg);color:#fff;font-weight:600}
+.pay b,.due b{display:block;font-size:17px}
+.due.hot b{color:var(--red)}
+.act{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;align-items:center}
+.act a,.act button,.act select{display:inline-flex;align-items:center;min-height:44px;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:0 14px;font-size:16px;text-decoration:none;font-weight:500}
+.act a{background:var(--plum);color:var(--onplum);border-color:var(--plum);font-weight:600}
+.act select.on{border-color:var(--red);font-weight:600}
+.note{grid-column:1/-1}.note textarea{width:100%;min-height:76px;border:1.5px solid var(--line);border-radius:10px;background:var(--soft);padding:10px;font-size:16px;display:block}
+#more{display:block;margin:12px auto 0;border:0;border-radius:10px;background:var(--ink);color:var(--bg);padding:0 22px;font-weight:600}
+.empty{padding:36px 0;max-width:56ch}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.job>div:first-child{grid-column:1/-1}}
+</style>
+<div id="list"></div><button id="more" hidden>Weitere Stellen zeigen</button>
+</main>
+<style>
+.know{background:var(--soft);margin-top:44px;padding-block:36px}
+.know .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px 36px;margin-top:18px}
+.know h2{font-size:32px}.know h3{font-size:20px;margin-bottom:6px}.know p{margin:0;max-width:62ch}
+footer{padding-block:22px 40px;font-size:15px;color:var(--mut)}footer p{max-width:80ch;margin:0 0 8px}
+</style>
+<section class="know"><div class="w"><h2>Vor der Bewerbung wichtig</h2><div class="g">
+<div><h3>Jugendamt geht auch mit Kindheitspädagogik</h3><p>Duisburg, Neuss und der Rhein-Kreis Neuss nennen den Abschluss für den Allgemeinen Sozialen Dienst ausdrücklich, Hilden lässt „Frühkindliche Pädagogik“ zu. Köln verlangt zusätzlich zwei Jahre Berufserfahrung.</p></div>
+<div><h3>Staatliche Anerkennung bereitlegen</h3><p>Viele Ämter und Träger fordern sie neben dem Bachelorzeugnis. Fehlt sie noch, zuerst klären, denn daran kann auch die Eingruppierung hängen.</p></div>
+<div><h3>Auf die Entgeltgruppe achten</h3><p>SD 12 startet bei 4.103 €, S 14 beim Amt bei 4.073 €, S 8b bei 3.579 € und S 8a bei 3.509 €. Wer aus dem Schichtdienst wechselt, verliert außerdem die Zuschläge. Die Erfahrungsstufe beim Wechsel verhandeln.</p></div>
+<div><h3>„Soziale Arbeit gefordert“ ist kein sicheres Nein</h3><p>Bei diesen Stellen ist Kindheitspädagogik nicht genannt. Ein kurzer Anruf klärt, ob der Abschluss anerkannt wird.</p></div>
+</div></div></section>
+<footer class="w"><p>Quelle der Stellen: Jobsuche der Bundesagentur für Arbeit, ohne Zeitarbeit. Nicht jede offene Stelle steht dort. Ergänzend lohnen <a href="https://www.stepstone.de/jobs/kindheitspaedagogin/in-dortmund">StepStone</a> und <a href="https://de.indeed.com/q-kindheitsp%C3%A4dagoge-l-dortmund-jobs.html">Indeed</a>.</p>
+<p>Gehälter sind Bruttomonatswerte in Vollzeit. „Laut Tabelle“ nutzt TVöD SuE und BAT-KF ab 1. Mai 2026, Stufe 1 bis 3. „Geschätzt“ heißt: Der Tarif ist genannt, die Gruppe nicht. Verbindlich ist immer die Anzeige.</p><p id="sync"></p></footer>
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const CAT={amt:'Amt und Jugendamt',wg:'Wohngruppe und Inobhutnahme',tg:'Tagesgruppe',klinik:'Klinik',ff:'Frühförderung und Therapie',amb:'Ambulante Hilfen',ber:'Beratung und Fachstelle',schule:'Schule und Ganztag',kita:'Kita'};
+const FIT={A:'Kindheitspädagogik genannt',B:'Pädagogischer Abschluss passt',C:'Soziale Arbeit gefordert, nachfragen'};
+const ST={'':'Status setzen',gemerkt:'Gemerkt',beworben:'Beworben',gespraech:'Gespräch',zusage:'Zusage',absage:'Absage'};
+const TAB={'S 8a':[3509,3738,3977],'S 8b':[3579,3813,4092],'S 9':[3649,3887,4167],'S 11a':[3846,4106,4291],'S 11b':[3915,4181,4368],'S 12':[3968,4237,4591],'S 13':[3978,4249,4617],'S 14':[4073,4351,4682],'S 15':[4113,4394,4692],'S 16':[4263,4558,4885],'S 17':[4352,4655,5139],'SD 8b':[3716,3716,4092],'SD 11':[4001,4365,4803],'SD 12':[4103,4408,4891],'SD 14':[4251,4533,4988]};
+const MINE=[4103,4408,4891,5420],EST={kita:[3510,3810],wg:[3580,4240],tg:[3580,4240],amt:[4070,4350]};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const day=()=>{const d=new Date;return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const days=s=>Math.round((new Date(s+'T12:00')-new Date(day()+'T12:00'))/864e5);
+const dm=s=>/^\d{4}-\d\d-\d\d$/.test(s||'')?s.slice(8)+'.'+s.slice(5,7)+'.'+s.slice(0,4):'';
+const eur=n=>Math.round(n).toLocaleString('de-DE');
+let jobs=[],feed=null,mine=store.get('sk-mine',{}),shown=30,cloud=null,loaded=false;
+const F0={tab:'alle',cat:'',q:'',km:100,sort:'fit',stufe:'0',onlyA:false,noshift:false,nolead:true,unb:false,money:false,city:''};
+let F={...F0,...store.get('sk-filter',{})};
+function pay(j){
+ if(j.salMin)return{a:+j.salMin,b:+(j.salMax||j.salMin),l:'laut Anzeige'+(j.group?', '+j.group:'')};
+ const g=String(j.group||'').split('/').map(x=>TAB[x.trim()]).filter(Boolean);
+ if(g.length)return{a:g[0][0],b:g[g.length-1][2],l:j.group+' laut Tabelle'};
+ if(/TVöD|BAT-KF|AVR/.test(j.tariff||'')&&!/^EG/.test(j.group||'')){const e=EST[j.cat]||[3920,4240];return{a:e[0],b:e[1],l:'geschätzt, '+j.tariff,e:1}}
+ return null}
+const lab=j=>mine[j.id]||{};
+const live=j=>j.active!==false&&!(j.deadline&&days(j.deadline)<0);
+function base(j){const m=lab(j);if(F.tab==='meine')return!!(m.status||m.note)&&!m.hidden;if(F.tab==='weg')return!!m.hidden;return live(j)&&!m.hidden}
+function pass(j,skip){
+ if(!base(j))return false;if(F.tab!=='alle')return true;
+ if(skip!=='cat'&&F.cat&&j.cat!==F.cat)return false;
+ if(skip!=='city'&&F.city&&j.city!==F.city)return false;
+ if(j.km>F.km||F.onlyA&&j.fit!=='A'||F.noshift&&j.shift||F.nolead&&j.lead||F.unb&&j.contract!=='unbefristet')return false;
+ if(F.money){const p=pay(j);if(!p||p.a<MINE[F.stufe]*.97)return false}
+ if(F.q){const h=[j.title,j.employer,j.city,CAT[j.cat],j.hint].join(' ').toLowerCase();if(!F.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false}
+ return true}
+function score(j){const p=pay(j);return({A:40,B:22,C:0}[j.fit]||0)+(p&&p.a>=MINE[F.stufe]*.97?18:0)-(j.lead?25:0)-(j.experience?12:0)-j.km/6+(j.cat==='kita'?-10:0)-(days(j.published)<-90?8:0)}
+const SORT={fit:(a,b)=>score(b)-score(a),frist:(a,b)=>(a.deadline||'9').localeCompare(b.deadline||'9')||score(b)-score(a),neu:(a,b)=>b.published.localeCompare(a.published)||score(b)-score(a),nah:(a,b)=>a.km-b.km||score(b)-score(a),geld:(a,b)=>(pay(b)?.a||0)-(pay(a)?.a||0)};
+function row(j){const p=pay(j),m=lab(j),d=j.deadline?days(j.deadline):null,u=/^https:\/\//.test(j.url||'')?j.url:'';
+ const t=[];if(j.active===false)t.push('<span class="new">nicht mehr online</span>');else if(days(j.published)>=-3)t.push('<span class="new">Neu</span>');
+ t.push(`<span${j.fit==='A'?' class="a"':''}>${FIT[j.fit]||''}</span>`,`<span>${esc(CAT[j.cat]||j.cat)}</span>`);
+ if(j.shift)t.push('<span>Schichtdienst</span>');if(j.contract)t.push(`<span>${esc(j.contract)}</span>`);
+ const v=[j.full&&'Vollzeit',j.part&&'Teilzeit'].filter(Boolean).join(' oder ');if(v)t.push(`<span>${v}</span>`);if(j.lead)t.push('<span>Leitung</span>');if(j.experience)t.push('<span>Berufserfahrung erwartet</span>');
+ let df='';if(p&&!p.e){const x=p.a-MINE[F.stufe];df=x>=0?(x<15?'Einstieg wie jetzt':'Einstieg '+eur(x)+' € über jetzt'):'Einstieg '+eur(-x)+' € unter jetzt'}
+ return`<article class="job" data-id="${esc(j.id)}"><div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(j.title)}</a>`:esc(j.title)}</h3><p>${esc(j.employer)}</p><p class="mut">${esc(j.city)}, ${esc(j.km)} km ab Dortmund</p><div class="tags">${t.join('')}</div>${j.hint?`<p style="margin-top:8px">${esc(j.hint)}</p>`:''}</div>
+<div class="pay">${p?`<b>${p.e?'ca. ':''}${eur(p.a)} bis ${eur(p.b)} €</b><span class="mut">${esc(p.l)}${df?'<br>'+df:''}</span>`:'<b>Keine Angabe</b><span class="mut">'+esc([j.tariff,j.group].filter(Boolean).join(', ')||'Gehalt erfragen')+'</span>'}</div>
+<div class="due${d!==null&&d<=7?' hot':''}"><b>${d===null?'Ohne Frist':d<0?'Frist abgelaufen':d===0?'Frist heute':d===1?'Frist morgen':'Noch '+d+' Tage'}</b><span class="mut">${j.deadline?'bis '+dm(j.deadline)+'<br>':''}online seit ${dm(j.published)}</span></div>
+<div class="act">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">Anzeige öffnen</a>`:''}<select data-a="st" aria-label="Status" class="${m.status?'on':''}">${Object.entries(ST).map(([k,l])=>`<option value="${k}"${(m.status||'')===k?' selected':''}>${l}</option>`).join('')}</select><button data-a="note">${m.note?'Notiz bearbeiten':'Notiz'}</button><button data-a="hide">${m.hidden?'Wieder zeigen':'Ausblenden'}</button></div>
+<div class="note"${m.note&&F.tab==='meine'?'':' hidden'}><textarea aria-label="Notiz" placeholder="Ansprechperson, Eindruck, nächste Schritte">${esc(m.note)}</textarea></div></article>`}
+function map(){const X=g=>(g-7.4699)*69.3,Y=t=>-(t-51.508)*111.2,by={};
+ for(const j of jobs)if(pass(j,'city')&&j.lat&&j.lng)(by[j.city]??={n:0,x:X(+j.lng),y:Y(+j.lat),km:j.km}).n++;
+ let h=`<circle class="in" r="${F.km}"/>`+[25,50,75,100].map(r=>`<circle class="r" r="${r}"/>`).join('');
+ const e=Object.entries(by).sort((a,b)=>b[1].n-a[1].n),box=[25,50,75,100].map(r=>[r*.5-9,-r*.866-3,20,8]);let tx=[25,50,75,100].map(r=>`<text x="${r*.5}" y="${-r*.866+2.6}" text-anchor="middle" style="font-weight:400">${r} km</text>`).join('');
+ for(const[c,o]of e){const r=1.7+Math.sqrt(o.n)*1.3;h+=`<circle class="c${F.city&&F.city!==c?' off':''}${F.city===c?' sel':''}" cx="${o.x.toFixed(1)}" cy="${o.y.toFixed(1)}" r="${r.toFixed(1)}" data-c="${esc(c)}" tabindex="0" role="button" aria-label="${esc(c)}, ${o.n} Stellen"><title>${esc(c)}: ${o.n}</title></circle>`;
+  const w=c.length*4.1,l=o.x+r+1+w>110,b=[l?o.x-r-1-w:o.x+r+1,o.y-4,w,8];
+  if((o.n>2||c===F.city||e.length<25)&&c.length<14&&!box.some(q=>b[0]<q[0]+q[2]&&q[0]<b[0]+b[2]&&b[1]<q[1]+q[3]&&q[1]<b[1]+b[3])){box.push(b);tx+=`<text x="${(l?o.x-r-1:o.x+r+1).toFixed(1)}" y="${(o.y+2.6).toFixed(1)}"${l?' text-anchor="end"':''} pointer-events="none">${esc(c)}</text>`}}
+ $('map').innerHTML=h+tx}
+function render(){
+ const ta=document.activeElement;if(ta&&ta.tagName==='TEXTAREA'&&$('list').contains(ta))return;
+ const cnt=t=>{const o=F.tab;F.tab=t;const n=jobs.filter(base).length;F.tab=o;return n};
+ $('tabs').innerHTML=[['alle','Offene Stellen'],['meine','Meine Bewerbungen'],['weg','Ausgeblendet']].map(([k,l])=>`<button data-t="${k}" aria-pressed="${F.tab===k}">${l} (${cnt(k)})</button>`).join('');
+ $('filters').hidden=F.tab!=='alle';$('reset').hidden=F.tab!=='alle';
+ const c={};jobs.forEach(j=>{if(pass(j,'cat'))c[j.cat]=(c[j.cat]||0)+1});const all=Object.values(c).reduce((a,b)=>a+b,0);
+ $('cats').innerHTML=[['','Alle'],...Object.entries(CAT)].map(([k,l])=>`<button data-k="${k}" aria-pressed="${F.cat===k}">${l} <small>${k?c[k]||0:all}</small></button>`).join('');
+ const L=jobs.filter(j=>pass(j)).sort(SORT[F.sort]||SORT.fit);
+ $('n').textContent=L.length;$('ntxt').textContent=(L.length===1?'Stelle':'Stellen')+(F.tab==='alle'&&F.city?' in '+F.city:'');
+ $('list').innerHTML=L.slice(0,shown).map(row).join('')||`<p class="empty">${!loaded?'Stellen werden geladen …':!jobs.length?'Noch keine Stellen gespeichert. Die nächste tägliche Suche füllt die Liste.':F.tab==='meine'?'Hier landet alles, wofür ein Status oder eine Notiz gesetzt ist.':F.tab==='weg'?'Nichts ausgeblendet.':'Keine Stelle passt zu diesen Filtern. Umkreis vergrößern oder Filter zurücksetzen.'}</p>`;
+ $('more').hidden=L.length<=shown;
+ const f=jobs.filter(j=>live(j)&&!lab(j).hidden&&j.deadline&&!j.lead&&j.fit!=='C').sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,5);
+ $('frwrap').hidden=!f.length;$('fr').innerHTML=f.map(j=>`<button data-j="${esc(j.id)}"><b>${dm(j.deadline).slice(0,6)} ${days(j.deadline)<=7?'(bald)':''}</b><span>${esc(j.employer)}: ${esc(j.title)}</span></button>`).join('');
+ if(feed||jobs.length){const u=feed?.updated?new Date(feed.updated):null;$('stand').textContent=jobs.filter(live).length+' offene Stellen bis 100 km um Dortmund'+(u&&!isNaN(u)?', Stand '+u.toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'}):'')}
+ map()}
+function sync(){for(const k of['q','km','sort','stufe'])$(k).value=F[k];for(const k of['onlyA','noshift','nolead','unb','money'])$(k).checked=F[k];$('kmo').textContent=F.km}
+function set(p){Object.assign(F,p);shown=30;store.set('sk-filter',F);sync();render()}
+const q={};
+async function push(id){if(!cloud)return;if(q[id]){q[id]=2;return}q[id]=1;try{await cloud.doc(id).set({...mine[id]})}catch(e){if(e?.code==='invalid_argument'){cloud=null;$('sync').textContent=LOCAL}}const again=q[id]===2;delete q[id];if(again)push(id)}
+const LOCAL='Status und Notizen werden nur in diesem Browser gespeichert.';
+function mark(id,p){mine[id]={status:'',note:'',hidden:false,...mine[id],...p,ts:Date.now()};store.set('sk-mine',mine);push(id)}
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)set({tab:b.dataset.t})};
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b)set({cat:b.dataset.k})};
+$('q').oninput=e=>set({q:e.target.value});$('km').oninput=e=>set({km:+e.target.value});
+$('sort').onchange=e=>set({sort:e.target.value});$('stufe').onchange=e=>set({stufe:e.target.value});
+for(const k of['onlyA','noshift','nolead','unb','money'])$(k).onchange=e=>set({[k]:e.target.checked});
+$('reset').onclick=()=>set({...F0,stufe:F.stufe});$('more').onclick=()=>{shown+=30;render()};
+const city=e=>{const c=e.target.dataset?.c;if(c)set({tab:'alle',city:F.city===c?'':c})};
+$('map').onclick=city;$('map').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();city(e)}};
+$('fr').onclick=e=>{const b=e.target.closest('button');if(!b)return;const j=jobs.find(x=>x.id===b.dataset.j);if(j){set({...F0,stufe:F.stufe,sort:'frist',q:j.employer});$('tabs').scrollIntoView()}};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const r=b.closest('.job'),id=r.dataset.id;
+ if(b.dataset.a==='hide'){mark(id,{hidden:!mine[id]?.hidden});render()}else{const n=r.querySelector('.note');n.hidden=!n.hidden;if(!n.hidden)n.firstElementChild.focus()}};
+$('list').onchange=e=>{if(e.target.dataset.a==='st'){mark(e.target.closest('.job').dataset.id,{status:e.target.value});render()}};
+const tm={};$('list').addEventListener('input',e=>{if(e.target.tagName!=='TEXTAREA')return;const id=e.target.closest('.job').dataset.id,v=e.target.value;mine[id]={status:'',hidden:false,...mine[id],note:v,ts:Date.now()};store.set('sk-mine',mine);clearTimeout(tm[id]);tm[id]=setTimeout(()=>push(id),700)});
+sync();render();
+{
+ const D=window.STELLEN;loaded=true;$('sync').textContent=LOCAL;
+ if(D){feed=D.feed;jobs=D.jobs.map(j=>({...j,km:+j.km||0,published:String(j.published||'')}));render()}
+ else{$('stand').textContent='Die Datei data.js fehlt.';render()}
+}
+}
+</script></body></html>
