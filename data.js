@@ -1,8 +1,8 @@
 window.STELLEN = {
 "feed": {
-"updated": "2026-12-28T06:07:57Z",
-"count": 203,
-"added": 41,
+"updated": "2026-12-29T06:34:13Z",
+"count": 212,
+"added": 10,
 "removed": 1
 },
 "jobs": [
@@ -1772,7 +1772,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003778736-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1801,7 +1801,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004106693-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1830,7 +1830,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003716901-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1859,7 +1859,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105384-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1888,7 +1888,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208619381-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1917,7 +1917,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208629099-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1946,7 +1946,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003958145-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -1975,7 +1975,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19217-0068094286-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2004,7 +2004,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004144171-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2033,7 +2033,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207939150-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2062,7 +2062,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004164233-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2091,7 +2091,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12287-JOB-883530-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2120,7 +2120,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21178-so5crm17yi-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2149,7 +2149,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/21178-4w3wq7bbvx-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2178,7 +2178,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20121-74d45b90902018b8a52-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2207,7 +2207,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18821-2386881-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2236,7 +2236,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003930868-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2265,7 +2265,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003967277-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2294,7 +2294,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004100901-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2323,7 +2323,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003909453-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2352,7 +2352,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004060221-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2381,7 +2381,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208475662-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2410,7 +2410,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004123148-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2439,7 +2439,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004152752-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2468,7 +2468,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13916-44633875-1215-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2497,7 +2497,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000061771-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2526,7 +2526,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20004-0069021751-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2556,7 +2556,7 @@ window.STELLEN = {
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
 "lastSeen": "2026-12-27",
-"active": true
+"active": false
 },
 {
 "id": "14684-0069214877",
@@ -2584,7 +2584,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14684-0069214877-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2613,7 +2613,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003904630-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2642,7 +2642,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12618-189852-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2671,7 +2671,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14779-0069258787-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2700,7 +2700,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/14779-0069258317-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2729,7 +2729,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003862022-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2758,7 +2758,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004133740-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2787,7 +2787,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004099621-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2816,7 +2816,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208924026-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2845,7 +2845,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19291-41199263_JB5323933-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2874,7 +2874,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003787994-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2903,7 +2903,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004129999-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2932,7 +2932,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004169562-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2961,7 +2961,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004065341-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -2990,7 +2990,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004065486-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3019,7 +3019,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003808698-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3048,7 +3048,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004167625-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3077,7 +3077,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208420368-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3106,7 +3106,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205907933-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3135,7 +3135,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100016568407-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3164,7 +3164,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004124406-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3193,7 +3193,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004064904-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3222,7 +3222,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004156409-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3251,7 +3251,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-32441d94-31d0-410a--S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3280,7 +3280,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003929845-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3309,7 +3309,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003988246-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3338,7 +3338,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004166194-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3367,7 +3367,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209034607-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3396,7 +3396,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003888870-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3425,7 +3425,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004145152-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3454,7 +3454,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004145280-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -3483,7 +3483,7 @@ window.STELLEN = {
 "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208452622-S",
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-27",
-"lastSeen": "2026-12-27",
+"lastSeen": "2026-12-29",
 "active": true
 },
 {
@@ -5920,6 +5920,296 @@ window.STELLEN = {
 "source": "Arbeitsagentur",
 "firstSeen": "2026-12-28",
 "lastSeen": "2026-12-28",
+"active": true
+},
+{
+"id": "10001-1004207542",
+"cat": "wg",
+"fit": "B",
+"title": "pädagogische Fachkraft für stationäre Wohngruppe",
+"employer": "Gemeinnützige Jugendhilfe einrichtung Leuchtturm GmbH",
+"city": "Bonn",
+"km": 96,
+"lat": 50.67,
+"lng": 7.14,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": true,
+"full": true,
+"part": true,
+"contract": "unbefristet",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004207542-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10000-1209154502",
+"cat": "kita",
+"fit": "A",
+"title": "Pädagogische Fachkraft",
+"employer": "Evangelischer Kitaverband an Emscher und Ruhr",
+"city": "Oberhausen",
+"km": 42,
+"lat": 51.47,
+"lng": 6.85,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": false,
+"full": true,
+"part": true,
+"contract": "befristet",
+"lead": false,
+"experience": false,
+"deadline": "2027-01-31",
+"group": "",
+"tariff": "BAT-KF",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209154502-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10000-1209148911",
+"cat": "amt",
+"fit": "A",
+"title": "Sozialarbeiter/in im Bereich Kindeswohl",
+"employer": "Stadt Krefeld",
+"city": "Krefeld",
+"km": 64,
+"lat": 51.35,
+"lng": 6.58,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": false,
+"full": true,
+"part": true,
+"contract": "unbefristet",
+"lead": false,
+"experience": true,
+"deadline": "2027-01-17",
+"group": "S 14",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209148911-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "13805-0069640931",
+"cat": "kita",
+"fit": "A",
+"title": "Erzieher Kita Kleine Wolkenstürmer in Bonn",
+"employer": "pme Familienservice GmbH ",
+"city": "Bonn",
+"km": 92,
+"lat": 50.71,
+"lng": 7.12,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": false,
+"full": true,
+"part": true,
+"contract": "",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13805-0069640931-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "13805-0069640851",
+"cat": "kita",
+"fit": "A",
+"title": "Stellvertretende Kitaleitung in Bonn",
+"employer": "pme Familienservice GmbH ",
+"city": "Bonn",
+"km": 92,
+"lat": 50.71,
+"lng": 7.12,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": false,
+"full": true,
+"part": true,
+"contract": "",
+"lead": true,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13805-0069640851-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10000-1209157231",
+"cat": "amt",
+"fit": "B",
+"title": "Sozialpädagogische Fachkräfte für die Fachdienste für Familien- und Erziehungshilfe",
+"employer": "Bundesstadt Bonn",
+"city": "Bonn",
+"km": 92,
+"lat": 50.71,
+"lng": 7.12,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": false,
+"full": true,
+"part": false,
+"contract": "",
+"lead": false,
+"experience": true,
+"deadline": "2027-01-10",
+"group": "S 14",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1209157231-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10001-1004207530",
+"cat": "wg",
+"fit": "B",
+"title": "pädagogische Fachkraft für stationäre Wohngruppe",
+"employer": "Gemeinnützige Jugendhilfe einrichtung Leuchtturm GmbH",
+"city": "Wachtberg",
+"km": 98,
+"lat": 50.65,
+"lng": 7.18,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": true,
+"full": true,
+"part": true,
+"contract": "unbefristet",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004207530-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10001-1004207779",
+"cat": "wg",
+"fit": "B",
+"title": "Erzieher:in für unsere Wohngruppe Vela",
+"employer": "Korallenriff GmbH",
+"city": "Sankt Augustin",
+"km": 84,
+"lat": 50.78,
+"lng": 7.19,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": true,
+"full": true,
+"part": true,
+"contract": "unbefristet",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004207779-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10001-1004207791",
+"cat": "wg",
+"fit": "C",
+"title": "Sozialarbeiter:in/ Sozialpädagog:in für unsere Wohngruppe Vela",
+"employer": "Korallenriff GmbH",
+"city": "Sankt Augustin",
+"km": 84,
+"lat": 50.78,
+"lng": 7.19,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": true,
+"full": true,
+"part": true,
+"contract": "unbefristet",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "TVöD",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004207791-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
+"active": true
+},
+{
+"id": "10001-1004206684",
+"cat": "wg",
+"fit": "B",
+"title": "Pädagogische Fachkraft stationäre Jugendhilfe in Brilon",
+"employer": "Diakonische Stiftung Ummeln",
+"city": "Brilon",
+"km": 80,
+"lat": 51.41,
+"lng": 8.61,
+"published": "2026-12-28",
+"salMin": null,
+"salMax": null,
+"shift": true,
+"full": false,
+"part": true,
+"contract": "",
+"lead": false,
+"experience": false,
+"deadline": "",
+"group": "",
+"tariff": "BAT-KF",
+"hint": "",
+"url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004206684-S",
+"source": "Arbeitsagentur",
+"firstSeen": "2026-12-29",
+"lastSeen": "2026-12-29",
 "active": true
 }
 ]
